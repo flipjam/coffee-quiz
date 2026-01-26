@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style 1: Playful & Colorful</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: white;
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 500px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            font-size: 32px;
+            margin: 0 0 10px 0;
+            text-align: center;
+        }
+        .subtitle {
+            color: #999;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        .question {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 25px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .option {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 20px;
+            margin: 12px 0;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: transform 0.2s;
+            font-size: 18px;
+            text-align: center;
+            font-weight: bold;
+        }
+        .option:hover {
+            transform: scale(1.05);
+        }
+        .label {
+            background: #FFD700;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div style="text-align: center;"><span class="label">STYLE PREVIEW #1</span></div>
+        <h1>☕ Coffee Quiz!</h1>
+        <div class="subtitle">Find your perfect brew</div>
+        <div class="question">How do you start your morning?</div>
+        <div class="option">🌅 Early riser, seize the day!</div>
+        <div class="option">😴 Hit snooze 3 times minimum</div>
+        <div class="option">🧘 Meditation and stretching</div>
+        <div class="option">📱 Scroll phone in bed</div>
+    </div>
+</body>
+</html>
